@@ -1,0 +1,29 @@
+
+# Dipendenze Node.js
+node_modules/
+
+# File di log
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# Variabili d'ambiente e credenziali
+.env
+.env.*
+!.env.example
+
+# File temporanei
+.DS_Store
+Thumbs.db
+
+# File di configurazione locali
+.vscode/
+
+# File temporanei del sistema
+*.tmp
+*.temp
+
+# Database locali (se non devono essere condivisi)
+*.db
+*.sqlite
+*.sqlite3
